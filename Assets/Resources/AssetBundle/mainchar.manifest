@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.1.8f1
+CRC: 2930519930
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9a071fc7009b907279bfb42e23ea839c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bc9f87c7e64ff656997db0f2b2a91703
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2dd627bfc07531c8a3f82be3b053c833
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Sprites/MainCharacter/Image/MainCharacter.png
+Dependencies: []

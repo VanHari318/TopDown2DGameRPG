@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.1.8f1
+CRC: 4179125658
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4f1109b937b149a8d2aa375164604bf0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bc9f87c7e64ff656997db0f2b2a91703
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 850dea3907180c0a2b74a3ed59e44970
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Sprites/MainCharacter/Image/Sword.png
+Dependencies: []
